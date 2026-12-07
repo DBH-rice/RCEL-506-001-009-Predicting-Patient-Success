@@ -1,5 +1,5 @@
 ## Predicting Patient Success
-#y Deaveyan Beltran-Hodge
+by Deaveyan Beltran-Hodge
 
 
 This Project explores historical patient data and test if Out-Of-Specification (OOS) for release assays can be predicted using two different initial assays. One assay looks into cellular composition while the other looks into biomarkers.
